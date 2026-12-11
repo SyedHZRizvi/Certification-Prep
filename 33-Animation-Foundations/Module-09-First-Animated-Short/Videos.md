@@ -52,7 +52,7 @@
 ## 📚 Recommended (~50 min)
 
 <div class="vg-grid" markdown="0">
-  <a class="vg-card" href="https://www.youtube.com/results?search_query=bouncing+ball+variations+rubber+bowling+weight+animation" data-video-id="EZC3KTAJk7U" target="_blank" rel="noopener">
+  <a class="vg-card" href="https://www.youtube.com/results?search_query=bouncing+ball+variations+rubber+bowling+weight+animation" target="_blank" rel="noopener">
     <div class="vg-thumb"><span>⚽</span><div class="vg-play">▶</div></div>
     <div class="vg-meta">
       <span class="vg-tag recommended">Recommended</span>
