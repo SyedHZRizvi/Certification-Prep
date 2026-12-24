@@ -198,7 +198,7 @@
   </div>
 </a>
 
-<a class="vg-card" href="https://www.youtube.com/results?search_query=juz+amma+last+surahs+complete+recitation+arabic+text" data-video-id="g3JCOFXTNn0" target="_blank" rel="noopener">
+<a class="vg-card" href="https://www.youtube.com/results?search_query=juz+amma+last+surahs+complete+recitation+arabic+text" target="_blank" rel="noopener">
   <div class="vg-thumb">📖<div class="vg-play">▶</div></div>
   <div class="vg-meta">
     <span class="vg-tag recommended">Recommended</span>
