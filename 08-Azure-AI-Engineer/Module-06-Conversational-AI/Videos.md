@@ -52,7 +52,7 @@
       <span class="vg-duration">⏱ 10 min · Language Studio walkthrough</span>
     </div>
   </a>
-  <a class="vg-card" href="https://www.youtube.com/results?search_query=Orchestration+workflow+Azure+AI+Language" target="_blank" rel="noopener" data-video-id="UCA7GUWweVE">
+  <a class="vg-card" href="https://www.youtube.com/results?search_query=Orchestration+workflow+Azure+AI+Language" target="_blank" rel="noopener">
     <div class="vg-thumb"><span>🎬</span><div class="vg-play">▶</div></div>
     <div class="vg-meta">
       <span class="vg-tag essential">Essential</span>
