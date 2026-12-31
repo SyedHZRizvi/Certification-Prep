@@ -188,7 +188,7 @@
   </div>
 </a>
 
-<a class="vg-card" href="https://www.youtube.com/results?search_query=qari+abdul+basit+surah+al+mulk+recitation" data-video-id="NdpBGYdQ_lU" target="_blank" rel="noopener">
+<a class="vg-card" href="https://www.youtube.com/results?search_query=qari+abdul+basit+surah+al+mulk+recitation" target="_blank" rel="noopener">
   <div class="vg-thumb">📖<div class="vg-play">▶</div></div>
   <div class="vg-meta">
     <span class="vg-tag essential">Essential</span>
